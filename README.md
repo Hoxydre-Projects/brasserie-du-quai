@@ -1,2 +1,2 @@
-# brasserie-du-quai
-Site vitrine fictif de la Brasserie du Quai, brasserie artisanale
+# Brasserie du Quai
+Site vitrine fictif d'une brasserie artisanale (HTML/CSS, 7 pages). Adresse : https://hoxydre-projects.github.io/brasserie-du-quai/ (après publication).
