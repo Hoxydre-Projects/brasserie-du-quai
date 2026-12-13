@@ -2,205 +2,237 @@
   --creme: #F5EDE0;
   --brun: #3B2A1E;
   --ambre: #B5651D;
-  --ambre-fonce: #8F4E14;
-  --papier: #FBF6EC;
-  --sable: #E6D3B8;
+  --ambre-fonce: #8A4A10;
+  --sable: #E8D9C0;
+  --filet: #3B2A1E;
 }
 
 * { box-sizing: border-box; }
+
+html { font-size: 100%; }
 
 body {
   margin: 0;
   background: var(--creme);
   color: var(--brun);
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
-  font-size: 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.6;
 }
 
 h1, h2, h3 {
-  font-family: Georgia, 'Times New Roman', serif;
-  line-height: 1.25;
-  margin: 0 0 0.5em;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+  line-height: 1.2;
+  margin: 0 0 0.6rem;
 }
+
 h1 { font-size: 2rem; }
 h2 { font-size: 1.5rem; }
 h3 { font-size: 1.2rem; }
-p { margin: 0 0 1em; }
 
-a { color: var(--ambre-fonce); }
-a:hover, a:focus { color: var(--brun); }
+p { margin: 0 0 1rem; }
 
-/* En-tête et menu */
-.site-header {
-  border-bottom: 1px solid var(--brun);
-  padding: 1rem;
+a { color: var(--brun); text-decoration: underline; }
+a:focus, .bouton:focus, input:focus, textarea:focus, select:focus {
+  outline: 3px solid var(--ambre);
+  outline-offset: 2px;
 }
-.header-inner {
+
+.conteneur {
   max-width: 960px;
   margin: 0 auto;
+  padding: 0 1rem;
 }
+
+/* En-tête et menu */
+.entete {
+  border-bottom: 1px solid var(--filet);
+  padding: 1rem 0;
+}
+
 .logo {
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.4rem;
-  font-weight: bold;
-  color: var(--brun);
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
   text-decoration: none;
+  margin-bottom: 0.6rem;
 }
-.menu {
+
+.menu ul {
   list-style: none;
-  margin: 0.75rem 0 0;
+  margin: 0;
   padding: 0;
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
 }
+
 .menu a {
   display: inline-block;
-  padding: 0.25rem 0;
-  color: var(--brun);
+  padding: 0.3rem 0;
   text-decoration: none;
   border-bottom: 2px solid transparent;
 }
-.menu a:hover, .menu a:focus { border-bottom-color: var(--brun); }
+
+.menu a:hover { border-bottom-color: var(--ambre); }
 .menu a[aria-current="page"] { border-bottom-color: var(--ambre); font-weight: bold; }
 
-/* Contenu */
-main {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 1rem;
-}
-section {
-  padding: 1.75rem 0;
-  border-top: 1px solid var(--brun);
-}
-section:first-child { border-top: 0; }
-
-.accroche {
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.2rem;
-  color: var(--ambre-fonce);
+/* Sections séparées par de fins filets */
+main section {
+  padding: 2rem 0;
+  border-top: 1px solid var(--filet);
 }
 
-/* Blocs de couleur à la place des photos */
-.bloc {
-  display: flex;
-  align-items: flex-end;
-  min-height: 160px;
-  padding: 1rem;
-  background: var(--ambre);
+main section:first-child { border-top: none; }
+
+/* Blocs de couleur (à la place des photos) */
+.bloc-ambre {
+  background: var(--ambre-fonce);
   color: var(--creme);
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.1rem;
+  padding: 2rem 1.25rem;
 }
-.bloc-brun { background: var(--brun); }
-.bloc-sable { background: var(--sable); color: var(--brun); }
 
-/* Mises en page */
-.deux-colonnes {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
-  align-items: center;
+.bloc-ambre h1, .bloc-ambre h2 { color: var(--creme); }
+
+.bloc-sable {
+  background: var(--sable);
+  color: var(--brun);
+  padding: 1.25rem;
+  border-left: 4px solid var(--ambre);
 }
-.cartes {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
+
+.illustration {
+  background: var(--ambre);
+  min-height: 160px;
+  margin-bottom: 1rem;
 }
-.carte {
-  background: var(--papier);
-  border: 1px solid var(--brun);
-  padding: 1rem;
-}
-.carte h3 { margin-bottom: 0.25em; }
-.degre {
+
+/* Boutons et liens d'action */
+.bouton {
   display: inline-block;
-  padding: 0.1rem 0.6rem;
   background: var(--brun);
   color: var(--creme);
-  font-size: 0.85rem;
+  border: 2px solid var(--brun);
+  padding: 0.6rem 1.2rem;
+  text-decoration: none;
+  font-family: Georgia, "Times New Roman", serif;
+  cursor: pointer;
+  font-size: 1rem;
 }
 
-/* Liste de bières (page Nos bières) */
+.bouton:hover { background: var(--ambre-fonce); border-color: var(--ambre-fonce); }
+
+.bloc-ambre .bouton {
+  background: var(--creme);
+  color: var(--brun);
+  border-color: var(--creme);
+}
+
+/* Liste de bières */
 .liste-bieres {
   list-style: none;
   margin: 0;
   padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
 }
-.liste-bieres li {
-  padding: 1rem 0;
-  border-top: 1px solid var(--brun);
-}
-.liste-bieres li:first-child { border-top: 0; }
 
-/* Boutons */
-.bouton {
-  display: inline-block;
-  padding: 0.6rem 1.2rem;
-  background: var(--brun);
-  color: var(--creme);
-  border: 2px solid var(--brun);
-  font-weight: bold;
-  text-decoration: none;
+.liste-bieres li {
+  border: 1px solid var(--filet);
+  padding: 1rem;
 }
-.bouton:hover, .bouton:focus {
-  background: var(--ambre-fonce);
-  border-color: var(--ambre-fonce);
-  color: #fff;
+
+.degre {
+  display: inline-block;
+  color: var(--ambre-fonce);
+  font-weight: bold;
+  margin-bottom: 0.5rem;
 }
 
 /* Horaires */
 .horaires {
   width: 100%;
-  max-width: 480px;
   border-collapse: collapse;
 }
-.horaires th, .horaires td {
-  padding: 0.5rem 0.25rem;
-  text-align: left;
-  border-bottom: 1px solid var(--sable);
-}
-.horaires th { font-weight: bold; }
 
-/* Formulaire (page Contact) */
+.horaires th, .horaires td {
+  text-align: left;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--sable);
+  font-weight: normal;
+}
+
+.horaires th { padding-right: 1rem; }
+
+/* Liens vers les autres pages */
+.liens-pages {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+.liens-pages a {
+  display: block;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--filet);
+  text-decoration: none;
+}
+
+.liens-pages a:hover { background: var(--sable); }
+
+/* Formulaire de démonstration */
 form { max-width: 560px; }
+
 label {
   display: block;
-  margin: 1rem 0 0.25rem;
+  margin-bottom: 0.25rem;
   font-weight: bold;
 }
+
 input, textarea, select {
+  display: block;
   width: 100%;
+  margin-bottom: 1rem;
   padding: 0.6rem;
-  background: var(--papier);
-  color: var(--brun);
-  border: 1px solid var(--brun);
   font: inherit;
+  color: var(--brun);
+  background: #FFFaf0;
+  border: 1px solid var(--brun);
+  border-radius: 0;
 }
+
 textarea { min-height: 140px; }
-form button { margin-top: 1rem; font: inherit; cursor: pointer; }
-.note {
+
+.mention {
   font-size: 0.9rem;
-  font-style: italic;
+  color: var(--ambre-fonce);
 }
 
 /* Pied de page */
-.site-footer {
-  border-top: 1px solid var(--brun);
-  padding: 1.25rem 1rem;
+.pied {
+  border-top: 1px solid var(--filet);
+  padding: 1.5rem 0 2rem;
   font-size: 0.9rem;
 }
-.footer-inner {
-  max-width: 960px;
-  margin: 0 auto;
-}
-.footer-inner p { margin: 0 0 0.5em; }
 
+.pied p { margin: 0 0 0.5rem; }
+
+/* Écrans plus larges */
 @media (min-width: 700px) {
-  h1 { font-size: 2.5rem; }
-  .deux-colonnes { grid-template-columns: 1fr 1fr; }
-  .cartes { grid-template-columns: repeat(3, 1fr); }
-  .bloc { min-height: 240px; }
+  h1 { font-size: 2.6rem; }
+  .entete .conteneur {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+  .logo { margin-bottom: 0; }
+  .menu ul { justify-content: flex-end; }
+  .liste-bieres { grid-template-columns: repeat(3, 1fr); }
+  .liens-pages { grid-template-columns: repeat(2, 1fr); }
+  .bloc-ambre { padding: 3rem 2rem; }
 }
