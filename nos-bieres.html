@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Les six bières de la Brasserie du Quai : blonde, blanche, ambrée, IPA, brune et stout.">
-  <meta name="theme-color" content="#F5EDE0">
   <title>Nos bières – Brasserie du Quai</title>
+  <meta name="description" content="Six bières artisanales de la Brasserie du Quai : blonde, blanche, ambrée, IPA, brune et stout.">
+  <meta name="theme-color" content="#F5EDE0">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-inner">
+  <header class="entete">
+    <div class="conteneur">
       <a class="logo" href="index.html">Brasserie du Quai</a>
-      <nav aria-label="Navigation principale">
-        <ul class="menu">
+      <nav class="menu" aria-label="Menu principal">
+        <ul>
           <li><a href="index.html">Accueil</a></li>
           <li><a href="nos-bieres.html" aria-current="page">Nos bières</a></li>
           <li><a href="notre-histoire.html">Notre histoire</a></li>
@@ -26,68 +26,75 @@
     </div>
   </header>
 
-  <main>
+  <main class="conteneur">
     <section>
-      <h1>Nos bières</h1>
-      <p class="accroche">Six bières, six caractères. Brassées en petites cuves, sans raccourci.</p>
-      <p>De la blonde légère à la stout profonde, chaque recette suit un style classique de la brasserie artisanale. Du malt, du houblon, de l'eau, de la levure. Du temps aussi.</p>
-      <div class="bloc bloc-sable">Du plus clair au plus sombre</div>
+      <div class="bloc-ambre">
+        <h1>Nos bières</h1>
+        <p>Six bières, brassées en petites cuves. Malts choisis, houblons dosés, fermentation patiente. Chacune a son caractère.</p>
+      </div>
     </section>
 
     <section>
       <h2>La gamme</h2>
       <ul class="liste-bieres">
         <li>
-          <h3>La Blonde du Quai</h3>
-          <p><span class="degre">5,0 % vol.</span></p>
-          <p>Notre bière de tous les jours. Robe dorée, mousse fine. Au nez, du pain frais et une pointe de fleurs. En bouche, une amertume douce et une finale nette.</p>
-          <p><strong>À boire avec :</strong> une planche de fromages, des frites, un après-midi au soleil.</p>
+          <h3>Blonde du Quai</h3>
+          <span class="degre">4,8 %</span>
+          <p>Notre bière du quotidien. Claire, ronde, facile à boire.</p>
+          <p><strong>Dégustation :</strong> pain frais, miel léger, finale légèrement amère.</p>
         </li>
         <li>
-          <h3>La Blanche des Docks</h3>
-          <p><span class="degre">4,8 % vol.</span></p>
-          <p>Une bière de blé, volontairement trouble. Zeste d'orange, un peu de coriandre, une texture ronde. Fraîche et vive, elle désaltère.</p>
-          <p><strong>À boire avec :</strong> des fruits de mer, une salade, un plat citronné.</p>
+          <h3>Blanche de la Marée</h3>
+          <span class="degre">4,5 %</span>
+          <p>Une blanche trouble, brassée avec du blé. Fraîche et désaltérante.</p>
+          <p><strong>Dégustation :</strong> zeste d'orange, coriandre, touche de citron.</p>
         </li>
         <li>
-          <h3>L'Ambrée Cuivre</h3>
-          <p><span class="degre">5,8 % vol.</span></p>
-          <p>Couleur de cuivre, parfum de caramel et de noisette grillée. Les malts torréfiés donnent une belle rondeur. L'amertume reste discrète.</p>
-          <p><strong>À boire avec :</strong> une viande rôtie, un fromage affiné, une tarte aux pommes.</p>
+          <h3>Ambrée du Port</h3>
+          <span class="degre">5,6 %</span>
+          <p>Une ambrée de caractère, couleur cuivre. Pour les soirs frais.</p>
+          <p><strong>Dégustation :</strong> caramel, noisette grillée, fruits secs.</p>
         </li>
         <li>
-          <h3>L'IPA du Port</h3>
-          <p><span class="degre">6,5 % vol.</span></p>
-          <p>Houblonnée généreusement. Pamplemousse, résine, un peu de fruit tropical. L'amertume est franche, la finale sèche et longue. Pour les curieux.</p>
-          <p><strong>À boire avec :</strong> une cuisine épicée, des burgers, un fromage bleu.</p>
+          <h3>IPA de la Jetée</h3>
+          <span class="degre">6,0 %</span>
+          <p>Une IPA bien houblonnée, avec une amertume nette mais propre.</p>
+          <p><strong>Dégustation :</strong> pamplemousse, résine de pin, fruits exotiques.</p>
         </li>
         <li>
-          <h3>La Brune des Marées</h3>
-          <p><span class="degre">6,2 % vol.</span></p>
-          <p>Robe acajou, mousse beige. Notes de chocolat au lait, de pruneau et de pain d'épices. Douce, chaude, sans lourdeur.</p>
-          <p><strong>À boire avec :</strong> un plat mijoté, un fromage de caractère, un dessert aux noix.</p>
+          <h3>Brune des Docks</h3>
+          <span class="degre">6,2 %</span>
+          <p>Une brune douce et profonde. Elle se prend lentement.</p>
+          <p><strong>Dégustation :</strong> pain d'épices, chocolat au lait, raisin sec.</p>
         </li>
         <li>
-          <h3>La Stout du Môle</h3>
-          <p><span class="degre">7,0 % vol.</span></p>
-          <p>Noire, dense, couronnée d'une mousse crémeuse. Café noir, cacao amer, orge torréfiée. La finale est longue et légèrement fumée.</p>
-          <p><strong>À boire avec :</strong> des huîtres, un fondant au chocolat, une glace à la vanille.</p>
+          <h3>Stout de Minuit</h3>
+          <span class="degre">6,8 %</span>
+          <p>Une stout noire, onctueuse, avec une mousse dense et crémeuse.</p>
+          <p><strong>Dégustation :</strong> café torréfié, cacao amer, note fumée.</p>
         </li>
       </ul>
     </section>
 
     <section>
+      <div class="bloc-sable">
+        <h2>À savoir</h2>
+        <p>Les bières sont servies fraîches, pas glacées : les arômes s'expriment mieux vers 6 à 10 °C.</p>
+        <p class="mention">L'abus d'alcool est dangereux pour la santé. À consommer avec modération.</p>
+      </div>
+    </section>
+
+    <section>
       <h2>Les goûter sur place</h2>
-      <p>Viens déguster les six bières lors d'une visite. Notre équipe te les présente, verre en main.</p>
+      <p>Venez les découvrir lors d'une visite de la brasserie, avec dégustation.</p>
       <p><a class="bouton" href="la-brasserie.html">Visites et horaires</a></p>
-      <p class="note">Site de démonstration : la Brasserie du Quai est fictive. L'abus d'alcool est dangereux pour la santé. À consommer avec modération.</p>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p>Brasserie du Quai – brasserie artisanale (site de démonstration).</p>
-      <p><a href="mentions-legales.html">Mentions légales</a> · <a href="contact.html">Contact</a></p>
+  <footer class="pied">
+    <div class="conteneur">
+      <p>Brasserie du Quai – site de démonstration, brasserie fictive.</p>
+      <p><a href="mentions-legales.html">Mentions légales</a></p>
     </div>
   </footer>
 </body>
