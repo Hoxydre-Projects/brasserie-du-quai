@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Brasserie du Quai</title>
+  <meta name="description" content="Une question, une visite de groupe à organiser ? Écrivez à la Brasserie du Quai, brasserie artisanale (site de démonstration).">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">Brasserie du Quai</a>
+      <nav class="menu" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="nos-bieres.html">Nos bières</a></li>
+          <li><a href="notre-histoire.html">Notre histoire</a></li>
+          <li><a href="la-brasserie.html">La brasserie</a></li>
+          <li><a href="ou-nous-trouver.html">Où nous trouver</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur">
+    <section>
+      <div class="bloc-ambre">
+        <h1>Contact</h1>
+        <p>Une question sur nos bières ? Une visite de groupe à organiser ? Écrivez-nous, on répond vite.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Écrivez-nous</h2>
+      <p class="mention">Formulaire de démonstration : aucun message n’est envoyé.</p>
+      <form action="#" method="get">
+        <label for="nom">Votre nom</label>
+        <input type="text" id="nom" name="nom" autocomplete="name" required>
+
+        <label for="email">Votre e-mail</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="sujet">Votre demande</label>
+        <select id="sujet" name="sujet">
+          <option value="question">Une question</option>
+          <option value="visite">Réserver une visite</option>
+          <option value="groupe">Visite de groupe</option>
+          <option value="autre">Autre</option>
+        </select>
+
+        <label for="message">Votre message</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button class="bouton" type="submit">Envoyer</button>
+      </form>
+      <p class="mention">Formulaire de démonstration : le bouton n’envoie rien.</p>
+    </section>
+
+    <section>
+      <h2>Nos coordonnées</h2>
+      <div class="bloc-sable">
+        <p><strong>Brasserie du Quai</strong><br>12 quai des Tonneliers<br>Adresse fictive</p>
+        <p>Téléphone : 01 00 00 00 00 (numéro fictif)<br>
+        E-mail : contact@brasserie-du-quai.example (adresse fictive)</p>
+        <p>Réponse sous 48 h, du lundi au vendredi.</p>
+      </div>
+      <p>Pour venir jusqu’à nous : <a href="ou-nous-trouver.html">plan et accès</a>.</p>
+    </section>
+
+    <section>
+      <h2>Voir aussi</h2>
+      <ul class="liens-pages">
+        <li><a href="la-brasserie.html">La brasserie : visites et horaires</a></li>
+        <li><a href="nos-bieres.html">Nos bières</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p>Brasserie du Quai – site fictif de démonstration.</p>
+      <p><a href="mentions-legales.html">Mentions légales</a></p>
+      <p>L’abus d’alcool est dangereux pour la santé. À consommer avec modération.</p>
+    </div>
+  </footer>
+</body>
+</html>
